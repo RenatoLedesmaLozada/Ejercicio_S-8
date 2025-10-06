@@ -1,0 +1,11 @@
+C:\Users\USER\source\Repositorios C#\Ejercicio3_S8\bin\Debug\Ejercicio3_S8.exe.config
+C:\Users\USER\source\Repositorios C#\Ejercicio3_S8\bin\Debug\Ejercicio3_S8.exe
+C:\Users\USER\source\Repositorios C#\Ejercicio3_S8\bin\Debug\Ejercicio3_S8.pdb
+C:\Users\USER\source\Repositorios C#\Ejercicio3_S8\obj\Debug\Ejercicio3_S8.csproj.AssemblyReference.cache
+C:\Users\USER\source\Repositorios C#\Ejercicio3_S8\obj\Debug\Ejercicio3_S8.Form1.resources
+C:\Users\USER\source\Repositorios C#\Ejercicio3_S8\obj\Debug\Ejercicio3_S8.Properties.Resources.resources
+C:\Users\USER\source\Repositorios C#\Ejercicio3_S8\obj\Debug\Ejercicio3_S8.csproj.GenerateResource.cache
+C:\Users\USER\source\Repositorios C#\Ejercicio3_S8\obj\Debug\Ejercicio3_S8.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\Repositorios C#\Ejercicio3_S8\obj\Debug\Ejercicio3_S8.exe
+C:\Users\USER\source\Repositorios C#\Ejercicio3_S8\obj\Debug\Ejercicio3_S8.pdb
+C:\Users\USER\source\Repositorios C#\Ejercicio3_S8\obj\Debug\Ejercicio3_S8.exe.config
